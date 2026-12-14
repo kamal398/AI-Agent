@@ -1,0 +1,652 @@
+[
+  {
+    "sku": "BM349936",
+    "product_title": "Benjara Jasi Power reclining chair with power headrest, LED lights, USB and USB-C ports, storage, and cup holders, Black",
+    "product_description": "Upgrade your living space with the Benjara power reclining chair with power headrest, LED lights, USB and USB-C ports, storage, and cup holders, finished in Black and crafted from Wood, Iron, Pocket Coil Springs, Leather Aire, Foam, LED. Premium quality wood and rust-resistant iron inner framework for durability. Resilient pocket coil springs seat construction offers enhanced support. Overall dimensions: 41L x 37W x 41H, Seat Height: 20, Seat Depth: 22, Seat Back Height: 27, Arm Height: 26, in inches.",
+    "key_features": [
+      "Premium quality wood and rust-resistant iron inner framework for durability.",
+      "Resilient pocket coil springs seat construction offers enhanced support.",
+      "High density foam padded cushions and tech-smart seat serve plush, personalized comfort.",
+      "Ultra soft, black leather aire upholstery offer skin loving smoothness.",
+      "Decorative quilted detailing adds rich, aesthetic and visual appeal."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Black",
+      "material": "Wood, Iron, Pocket Coil Springs, Leather Aire, Foam, LED",
+      "assembly_required": "Yes",
+      "dimensions": "41L x 37W x 41H, Seat Height: 20, Seat Depth: 22, Seat Back Height: 27, Arm Height: 26, in inches",
+      "weight": "118 lbs",
+      "weight_capacity": "Supports 300lbs of distributed weight comfortably",
+      "style": "Modern, contemporary style",
+      "collection": "Jasi",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 129.0
+    },
+    "generation_method": "grounded_deterministic"
+  },
+  {
+    "sku": "BM349937",
+    "product_title": "Benjara Jasi Power reclining chair with power headrest, LED lights, USB and USB-C ports, storage, and cup holders, Ice Gray",
+    "product_description": "Upgrade your living space with the Benjara power reclining chair with power headrest, LED lights, USB and USB-C ports, storage, and cup holders, finished in Ice Gray and crafted from Wood, Iron, Pocket Coil Springs, Leather Aire, Foam, LED. Premium quality wood and rust-resistant iron inner framework for durability. Resilient pocket coil springs seat construction offers enhanced support. Overall dimensions: 41L x 37W x 41H, Seat Height: 20, Seat Depth: 22, Seat Back Height: 27, Arm Height: 26, in inches.",
+    "key_features": [
+      "Premium quality wood and rust-resistant iron inner framework for durability.",
+      "Resilient pocket coil springs seat construction offers enhanced support.",
+      "High density foam padded cushions and tech-smart seat serve plush, personalized comfort.",
+      "Ultra soft, ice gray aire upholstery offer skin loving smoothness.",
+      "Decorative quilted detailing adds rich, aesthetic and visual appeal."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Ice Gray",
+      "material": "Wood, Iron, Pocket Coil Springs, Leather Aire, Foam, LED",
+      "assembly_required": "Yes",
+      "dimensions": "41L x 37W x 41H, Seat Height: 20, Seat Depth: 22, Seat Back Height: 27, Arm Height: 26, in inches",
+      "weight": "118 lbs",
+      "weight_capacity": "Supports 300lbs of distributed weight comfortably",
+      "style": "Modern, contemporary style",
+      "collection": "Jasi",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 129.0
+    },
+    "generation_method": "grounded_deterministic"
+  },
+  {
+    "sku": "BM349938",
+    "product_title": "Benjara Sofa Chaise Lounge Chair",
+    "product_description": "This oversized sofa chaise lounge chair features a sturdy wood construction, dense foam padded seat and back cushions, and soft corduroy upholstery in a dark gray finish. It includes five matching throw pillows and built-in USB ports for convenient device charging. Assembly is required.",
+    "key_features": [
+      "Material: Wood, Plastic, Corduroy, Foam.",
+      "Assembly Required: Yes.",
+      "Collection: Mony.",
+      "Style: Modern, contemporary style.",
+      "Dimensions: 65L x 67W x 39H, Seat Height: 19.5, Seat Width: 49, Seat Depth: 38, Seat Back Height: 18.5, Arm Height: 19.5, in inches."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Dark Gray, Black",
+      "material": "Wood, Plastic, Corduroy, Foam",
+      "assembly_required": "Yes",
+      "dimensions": "65L x 67W x 39H, Seat Height: 19.5, Seat Width: 49, Seat Depth: 38, Seat Back Height: 18.5, Arm Height: 19.5, in inches",
+      "weight": "207 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Mony",
+      "shipping_cartons": 2,
+      "shipping_weight_lbs": 219.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349939",
+    "product_title": "Benjara Sofa Chaise Lounge Chair",
+    "product_description": "This oversized sofa chaise lounge chair features a sturdy wood construction, plush comfort, and a unique blend of textures. The soft corduroy upholstery in light gray offers a smooth and textured finish. Perfect for modern living spaces.",
+    "key_features": [
+      "Material: Wood, Plastic, Corduroy, Foam.",
+      "Assembly Required: Yes.",
+      "Collection: Mony.",
+      "Style: Modern, Contemporary Style.",
+      "Dimensions: 65L x 67W x 39H, Seat Height: 19.5, Seat Width: 49, Seat Depth: 38, Seat Back Height: 18.5, Arm Height: 19.5, in inches."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Light Gray, Black",
+      "material": "Wood, Plastic, Corduroy, Foam",
+      "assembly_required": "Yes",
+      "dimensions": "65L x 67W x 39H, Seat Height: 19.5, Seat Width: 49, Seat Depth: 38, Seat Back Height: 18.5, Arm Height: 19.5, in inches",
+      "weight": "207 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Mony",
+      "shipping_cartons": 2,
+      "shipping_weight_lbs": 219.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349940",
+    "product_title": "Benjara Kele Dresser Chest",
+    "product_description": "Modern, contemporary style dresser chest with spacious rectangular surface and four smooth gliding drawers. Sustainably crafted with particle board and durable PU paper lamination. Sleek metal handles in a striking silver finish.",
+    "key_features": [
+      "Material: Particle Board, PU Paper Lamination, Metal.",
+      "Assembly Required: Yes.",
+      "Dimensions: 18L x 32W x 41H, in inches.",
+      "Weight Capacity: 25lbs (top and each drawer).",
+      "Safety Feature: Tip-over restraint device."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Silver",
+      "material": "Particle Board, PU Paper Lamination, Metal",
+      "assembly_required": "Yes",
+      "dimensions": "18L x 32W x 41H, in inches",
+      "weight": "94 lbs",
+      "weight_capacity": "Top and each drawer supports 25lbs of distributed weight",
+      "style": "Modern, contemporary style",
+      "collection": "Kele",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 117.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349941",
+    "product_title": "Benjara Kele Dresser Chest",
+    "product_description": "Modern, contemporary style dresser chest with spacious rectangular surface for storage and decoration. Four smooth gliding drawers offer ample space for clothes, linens, and bedtime essentials. Sleek metal handles in a trendy black finish.",
+    "key_features": [
+      "Material: Particle Board, PU Paper Lamination, Metal.",
+      "Assembly Required: Yes.",
+      "Dimensions: 18L x 32W x 41H, in inches.",
+      "Collection: Kele.",
+      "Style: Modern, contemporary style."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Light Oak Brown, Black",
+      "material": "Particle Board, PU Paper Lamination, Metal",
+      "assembly_required": "Yes",
+      "dimensions": "18L x 32W x 41H, in inches",
+      "weight": "94 lbs",
+      "weight_capacity": "Top and each drawer supports 25lbs of distributed weight",
+      "style": "Modern, contemporary style",
+      "collection": "Kele",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 117.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349942",
+    "product_title": "Benjara Lara Dresser Chest",
+    "product_description": "Modern, contemporary style dresser chest with spacious rectangular surface for storage and decoration. Four smooth gliding drawers offer ample space for clothes, linens, and bedtime essentials. Sleek metal handles and round knobs in a trendy black finish.",
+    "key_features": [
+      "Material: Particle Board, PU Paper Lamination, Metal.",
+      "Assembly Required: Yes.",
+      "Dimensions: 18L x 32W x 42H, in inches.",
+      "Collection: Lara.",
+      "Style: Modern, contemporary style."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Black",
+      "material": "Particle Board, PU Paper Lamination, Metal",
+      "assembly_required": "Yes",
+      "dimensions": "18L x 32W x 42H, in inches",
+      "weight": "91 lbs",
+      "weight_capacity": "Top and each drawer supports 25lbs of distributed weight",
+      "style": "Modern, contemporary style",
+      "collection": "Lara",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 110.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349943",
+    "product_title": "Benjara Lara Dresser Chest",
+    "product_description": "Modern, contemporary style dresser chest with spacious rectangular surface, ideal for storage and decoration purposes. Four smooth gliding drawers offer ample space for clothes, linens, and bedtime essentials. Sleek metal handles and round knobs in a trendy black finish.",
+    "key_features": [
+      "Material: Particle Board, PU Paper Lamination, Metal.",
+      "Assembly Required: Yes.",
+      "Dimensions: 18L x 32W x 42H, in inches.",
+      "Collection: Lara.",
+      "Style: Modern, contemporary style."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Light Oak Brown, Black",
+      "material": "Particle Board, PU Paper Lamination, Metal",
+      "assembly_required": "Yes",
+      "dimensions": "18L x 32W x 42H, in inches",
+      "weight": "91 lbs",
+      "weight_capacity": "Top and each drawer supports 25lbs of distributed weight",
+      "style": "Modern, contemporary style",
+      "collection": "Lara",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 110.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349944",
+    "product_title": "Benjara Tavi Coffee Table",
+    "product_description": "Crafted using durable wood, this coffee table features a high quality mirror glass top for a reflective appeal. The spacious round surface is ideal for storage and decoration. The integrated LED lighting offers customizable, ambient glow.",
+    "key_features": [
+      "Material: Wood, Mirror Glass, LED.",
+      "Assembly Required: No.",
+      "Collection: Tavi.",
+      "Style: Modern, contemporary style.",
+      "Dimensions: 39L x 39W x 18.5H, in inches."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Gold",
+      "material": "Wood, Mirror Glass, LED",
+      "assembly_required": "No",
+      "dimensions": "39L x 39W x 18.5H, in inches",
+      "weight": "106 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Tavi",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 115.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349945",
+    "product_title": "Benjara Tavi Coffee Table Set",
+    "product_description": "Modern, contemporary coffee table set with mirror glass tops and integrated LED lighting. Durable wood construction and gold finished brim add a luxurious touch. Perfect for storage and decoration.",
+    "key_features": [
+      "Three piece coffee table set includes one coffee table and two side end tables.",
+      "Crafted using durable wood, ensuring long lasting sustainability.",
+      "High quality mirror glass tops create a reflective appeal and an illusion of spaciousness.",
+      "Spacious round surface, ideal for storage and decoration purposes.",
+      "Vertical reeded details on the base boast textural interest and rich sophistication."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Gold",
+      "material": "Wood, Mirror Glass, LED",
+      "assembly_required": "No",
+      "dimensions": "Coffee Table Dimension: 39L x 39W x 18.5H, in inches; Side Table Dimension: 19.5L x 19.5W x 19.5H, in inches",
+      "weight": "234 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Tavi",
+      "shipping_cartons": 3,
+      "shipping_weight_lbs": 257.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349946",
+    "product_title": "Benjara Coffee Table",
+    "product_description": "Modern coffee table with faux marble tabletop and smooth gliding drawer. Spacious rectangular surface ideal for storage and decoration. Embossed wave textured drawer front adds a unique aesthetic.",
+    "key_features": [
+      "Material: MDF, Faux Marble, PU Foil.",
+      "Assembly Required: Yes.",
+      "Dimensions: 23.5L x 47W x 15.5H, in inches.",
+      "Weight Capacity: 250lbs.",
+      "Collection: Sda."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Black",
+      "material": "MDF, Faux Marble, PU Foil",
+      "assembly_required": "Yes",
+      "dimensions": "23.5L x 47W x 15.5H, in inches",
+      "weight": "82 lbs",
+      "weight_capacity": "Supports 250lbs of distributed weight comfortably",
+      "style": "Modern, contemporary style",
+      "collection": "Sda",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 84.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349947",
+    "product_title": "Benjara Sideboard Buffet Console",
+    "product_description": "Modern, contemporary style sideboard buffet console with faux marble tabletop and double doors. Spacious rectangular surface ideal for storage and decoration. Embossed wave textured door fronts add a unique aesthetic.",
+    "key_features": [
+      "One sideboard buffet console.",
+      "Durable and sustainable MDF construction.",
+      "Faux marble tabletop with distinctive veins.",
+      "Spacious rectangular surface.",
+      "Two cabinets with double doors and one inner adjustable shelf in each."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Black",
+      "material": "MDF, Faux Marble, PU Foil",
+      "assembly_required": "Yes",
+      "dimensions": "15L x 63W x 25.5H, in inches",
+      "weight": "106 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Sda",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 108.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349948",
+    "product_title": "Benjara Nue Coffee Table",
+    "product_description": "Crafted from high quality materials for sustainability, this coffee table features a sturdy white marble glass tabletop with a 3D printed textured design. The spacious rectangular surface is ideal for storage and decoration. The lower shelf provides room for storing daily essentials.",
+    "key_features": [
+      "Bentwood, MDF, Solid Wood, Marble Glass.",
+      "Assembly Required.",
+      "Modern, Contemporary Style.",
+      "23.5L x 47W x 17H (in inches).",
+      "Dichromatic storage shelf with black and light brown wood grain finish."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White, Light Brown, Black",
+      "material": "Bentwood, MDF, Solid Wood, Marble Glass",
+      "assembly_required": "Yes",
+      "dimensions": "23.5L x 47W x 17H, in inches",
+      "weight": "46 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Nue",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 56.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349949",
+    "product_title": "Benjara Coffee Table",
+    "product_description": "Crafted from high quality materials for sustainability, this coffee table features a sturdy black marble glass tabletop and a spacious rectangular surface. The shelf and tabletop are connected by a curved bentwood design for added elegance. The coffee table is ideal for storage and decoration purposes.",
+    "key_features": [
+      "Material: Bentwood, MDF, Solid Wood, Marble Glass.",
+      "Assembly Required: Yes.",
+      "Dimensions: 23.5L x 47W x 17H, in inches.",
+      "Color: Light Brown, Black.",
+      "Style: Modern, contemporary style."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Light Brown, Black",
+      "material": "Bentwood, MDF, Solid Wood, Marble Glass",
+      "assembly_required": "Yes",
+      "dimensions": "23.5L x 47W x 17H, in inches",
+      "weight": "46 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Nue",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 56.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349950",
+    "product_title": "Benjara Coffee Table",
+    "product_description": "Crafted from high quality materials for sustainability, this coffee table features a sturdy gray marble glass tabletop with a 3D printed textured design. The spacious rectangular surface is ideal for storage and decoration. The lower shelf provides room for daily essentials.",
+    "key_features": [
+      "Material: Bentwood, MDF, Solid Wood, Marble Glass.",
+      "Assembly Required: Yes.",
+      "Style: Modern, Contemporary Style.",
+      "Dimensions: 23.5L x 47W x 17H, in inches.",
+      "Color: Gray, Light Brown, Black."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Gray, Light Brown, Black",
+      "material": "Bentwood, MDF, Solid Wood, Marble Glass",
+      "assembly_required": "Yes",
+      "dimensions": "23.5L x 47W x 17H, in inches",
+      "weight": "46 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Nue",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 56.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349951",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand with fireplace and heater. Includes two single door cabinets and two open shelves with ambient LED lighting. Assembly required.",
+    "key_features": [
+      "Material: MDF, Particle Board, Metal, LED.",
+      "Assembly Required: Yes.",
+      "Collection: Rera.",
+      "Style: Modern, transitional style.",
+      "Dimensions: 16L x 70W x 33H, in inches."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Gray Walnut, Gold",
+      "material": "MDF, Particle Board, Metal, LED",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 70W x 33H, in inches",
+      "weight": "154 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Rera",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 183.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349952",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand media cabinet with fireplace and heater. Includes ambient LED lighting and 11 temperature settings for the heater. Gray walnut finish with natural grain details.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and heater.",
+      "Quality MDF and particle board construction.",
+      "Two cabinets with wood-paneled single glass doors.",
+      "Doors with sleek silver metal handles.",
+      "Ambient LED lighting inside each cabinet."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Gray Walnut, Silver",
+      "material": "MDF, Particle Board, Metal, Glass, LED",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 70W x 25H, in inches",
+      "weight": "116 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Sumi",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 143.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349953",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand with fireplace and heater. Features two cabinets with wood-paneled double glass doors and an adjustable interior shelf. Includes ambient LED lighting with multiple color settings.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and heater.",
+      "Quality MDF and particle board construction.",
+      "Two cabinets with wood-paneled double glass doors.",
+      "One spacious open shelf.",
+      "Ambient LED lighting with multiple color settings."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Gray Walnut, Gold",
+      "material": "MDF, Particle Board, Metal, Glass, LED",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 70W x 33H, in inches",
+      "weight": "110 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Tony",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 130.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349954",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand with fireplace and heater. Includes two cabinets with wood-paneled double glass doors and one adjustable interior shelf. Features ambient LED lighting and realistic electric fireplace.",
+    "key_features": [
+      "Material: MDF, Particle Board, Metal, Glass, LED.",
+      "Assembly Required: Yes.",
+      "Dimensions: 16L x 70W x 33H, in inches.",
+      "Collection: Tony.",
+      "Style: Modern, transitional style."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White Walnut, Gold",
+      "material": "MDF, Particle Board, Metal, Glass, LED",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 70W x 33H, in inches",
+      "weight": "110 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Tony",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 130.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349955",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand with fireplace and heater, featuring MDF and particle board construction, and ambient LED lighting.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and heater.",
+      "Quality MDF and particle board construction for durability and long term use.",
+      "One spacious single door cabinet on both sides offers hidden storage for media essentials.",
+      "Doors with round, gold metal knobs offer ease of access.",
+      "Three open shelves in the center for video games, books, or other accessories."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Gray Walnut, Gold",
+      "material": "MDF, Particle Board, Metal, LED",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 70W x 33H, in inches",
+      "weight": "135 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Ambi",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 143.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349956",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand with fireplace and heater, featuring MDF and particle board construction, and ambient LED lighting.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and heater.",
+      "Quality MDF and particle board construction for durability and long term use.",
+      "One spacious single door cabinet on both sides offers hidden storage for media essentials.",
+      "Doors with round, gold metal knobs offer ease of access.",
+      "Three open shelves in the center for video games, books, or other accessories."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White Walnut, Gold",
+      "material": "MDF, Particle Board, Metal, LED",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 70W x 33H, in inches",
+      "weight": "135 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Ambi",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 143.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349957",
+    "product_title": "Benjara TV Stand Media Cabinet",
+    "product_description": "Modern, transitional style TV stand with integrated electric fireplace and Bluetooth speaker. Durable and sustainable wood construction. Accommodates large flat-screen TVs.",
+    "key_features": [
+      "Durable and sustainable wood construction.",
+      "Integrated electric fireplace.",
+      "Bluetooth speaker with wireless audio streaming.",
+      "Wide rectangular profile for large flat-screen TVs.",
+      "Glossy mirror finished bold black tone."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Black",
+      "material": "Wood",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 71W x 25H, in inches",
+      "weight": "150 lbs",
+      "weight_capacity": null,
+      "style": "Modern, transitional style",
+      "collection": "Vista",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 203.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349958",
+    "product_title": "Benjara Dori TV Stand Media Cabinet",
+    "product_description": "Modern, contemporary style TV stand with fireplace and Bluetooth speaker. Durable and sustainable wood construction. High gloss lacquer finished top.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and Bluetooth speaker.",
+      "Durable and sustainable wood construction.",
+      "High gloss lacquer finished top.",
+      "Wide rectangular profile for large flat-screen TVs.",
+      "Four smooth gliding drawers with handless design for media accessories storage."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "Black",
+      "material": "Wood",
+      "assembly_required": "No",
+      "dimensions": "16L x 71W x 26H, in inches",
+      "weight": "172 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Dori",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 179.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349959",
+    "product_title": "Benjara Dori TV Stand Media Cabinet",
+    "product_description": "Modern, contemporary style TV stand with fireplace and Bluetooth speaker. Durable and sustainable wood construction. High gloss lacquer finished top for versatile storage and decoration.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and Bluetooth speaker.",
+      "Durable and sustainable wood construction.",
+      "High gloss lacquer finished top.",
+      "Wide rectangular profile for large flat-screen TVs.",
+      "Four smooth gliding drawers with handless design for convenient storage of media accessories."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White",
+      "material": "Wood",
+      "assembly_required": "No",
+      "dimensions": "16L x 71W x 26H, in inches",
+      "weight": "172 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Dori",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 179.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  },
+  {
+    "sku": "BM349960",
+    "product_title": "Benjara TV Stand Media Cabinet with Fireplace",
+    "product_description": "Modern, contemporary TV stand with fireplace and Bluetooth speaker. Durable and sustainable wood construction. High gloss lacquer finished top for versatile storage and decoration.",
+    "key_features": [
+      "One TV stand media cabinet with fireplace and Bluetooth speaker.",
+      "Durable and sustainable wood construction.",
+      "High gloss lacquer finished top.",
+      "Wide rectangular profile for large flat-screen TVs.",
+      "Textured panel accents with ambient spot lighting."
+    ],
+    "important_attributes": {
+      "brand": "Benjara",
+      "color": "White",
+      "material": "Wood",
+      "assembly_required": "Yes",
+      "dimensions": "16L x 71W x 26H, in inches",
+      "weight": "172 lbs",
+      "weight_capacity": null,
+      "style": "Modern, contemporary style",
+      "collection": "Cere",
+      "shipping_cartons": 1,
+      "shipping_weight_lbs": 179.0
+    },
+    "generation_method": "ollama:llama3.2:3b"
+  }
+]

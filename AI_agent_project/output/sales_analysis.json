@@ -1,0 +1,507 @@
+{
+  "cleaning_report": {
+    "vendor_rows_raw": 25,
+    "vendor_rows_cleaned": 25,
+    "avg_non_empty_bullets": 13.64,
+    "sales_rows_raw": 10692,
+    "sales_rows_valid": 10182,
+    "cancelled_rows_excluded": 452,
+    "pending_rows_excluded": 22,
+    "zero_price_rows_excluded": 36,
+    "unmapped_carrier_rows_normalized": 1593,
+    "oj_shipping_rows_included": 447,
+    "notes": [
+      "Collapsed ragged Bullet 1-20 columns (avg 13.6 non-empty bullets/SKU) and stripped trailing punctuation in Material Used.",
+      "Excluded 452 Cancelled lines (including all 94 zero-quantity lines) and 22 Pending lines from recognized sales.",
+      "Excluded 36 active lines with price <= 0 or amount <= 0 (likely replacements/samples) from revenue totals.",
+      "Included 447 'OJ Shipping' (in-transit) lines alongside 'Processed' lines.",
+      "Normalized 1593 'Carrier Not Mapped' entries to 'Unmapped' without dropping their revenue.",
+      "Stripped leading/trailing whitespace from Customer Name and SKU fields; identified 154 SKUs with 0 net units sold."
+    ]
+  },
+  "sales_analysis": {
+    "date_range_start": "2025-07-02",
+    "date_range_end": "2025-09-01",
+    "total_sales": 2667260.23,
+    "units_sold": 12244,
+    "total_valid_orders": 9915,
+    "total_valid_lines": 10182,
+    "average_order_value": 269.01,
+    "top_performing_skus_by_revenue": [
+      {
+        "masked_sku": "MFK-46119",
+        "total_revenue": 52085.34,
+        "units_sold": 185,
+        "order_count": 173,
+        "avg_unit_price": 282.55,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "IR150924",
+        "total_revenue": 38515.53,
+        "units_sold": 30,
+        "order_count": 30,
+        "avg_unit_price": 1283.85,
+        "vendor_type": "Wexford Overseas"
+      },
+      {
+        "masked_sku": "MFK-87865",
+        "total_revenue": 22728.01,
+        "units_sold": 47,
+        "order_count": 47,
+        "avg_unit_price": 483.57,
+        "vendor_type": "Larkspur Enterprises"
+      },
+      {
+        "masked_sku": "MFK-107221",
+        "total_revenue": 20676.36,
+        "units_sold": 56,
+        "order_count": 56,
+        "avg_unit_price": 369.22,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "MFK-363098",
+        "total_revenue": 18439.8,
+        "units_sold": 91,
+        "order_count": 90,
+        "avg_unit_price": 202.9,
+        "vendor_type": "Orbita Handicraft"
+      },
+      {
+        "masked_sku": "MFK-62000",
+        "total_revenue": 18164.32,
+        "units_sold": 57,
+        "order_count": 55,
+        "avg_unit_price": 318.96,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "MFK-991105",
+        "total_revenue": 16988.13,
+        "units_sold": 55,
+        "order_count": 55,
+        "avg_unit_price": 308.88,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "MFK-394147",
+        "total_revenue": 14308.84,
+        "units_sold": 39,
+        "order_count": 35,
+        "avg_unit_price": 369.11,
+        "vendor_type": "Caldera Overseas"
+      },
+      {
+        "masked_sku": "MFK-625892",
+        "total_revenue": 13360.78,
+        "units_sold": 46,
+        "order_count": 46,
+        "avg_unit_price": 290.45,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "IR412953",
+        "total_revenue": 13224.53,
+        "units_sold": 14,
+        "order_count": 14,
+        "avg_unit_price": 944.61,
+        "vendor_type": "Palmero Wholesale"
+      }
+    ],
+    "top_performing_skus_by_units": [
+      {
+        "masked_sku": "MFK-46119",
+        "total_revenue": 52085.34,
+        "units_sold": 185,
+        "order_count": 173,
+        "avg_unit_price": 282.55,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "IR28604",
+        "total_revenue": 2652.01,
+        "units_sold": 111,
+        "order_count": 72,
+        "avg_unit_price": 24.16,
+        "vendor_type": "Silverpine Enterprises"
+      },
+      {
+        "masked_sku": "IR81630",
+        "total_revenue": 2578.16,
+        "units_sold": 104,
+        "order_count": 100,
+        "avg_unit_price": 24.66,
+        "vendor_type": "Ardenza Overseas"
+      },
+      {
+        "masked_sku": "IR31340",
+        "total_revenue": 497.15,
+        "units_sold": 98,
+        "order_count": 40,
+        "avg_unit_price": 5.83,
+        "vendor_type": "Ardenza Overseas"
+      },
+      {
+        "masked_sku": "MFK-229529",
+        "total_revenue": 10373.93,
+        "units_sold": 96,
+        "order_count": 95,
+        "avg_unit_price": 108.14,
+        "vendor_type": "Bluecrest Decor"
+      },
+      {
+        "masked_sku": "MFK-363098",
+        "total_revenue": 18439.8,
+        "units_sold": 91,
+        "order_count": 90,
+        "avg_unit_price": 202.9,
+        "vendor_type": "Orbita Handicraft"
+      },
+      {
+        "masked_sku": "BIK-J-84J",
+        "total_revenue": 5937.56,
+        "units_sold": 90,
+        "order_count": 47,
+        "avg_unit_price": 66.19,
+        "vendor_type": "Bluecrest Home"
+      },
+      {
+        "masked_sku": "IR01294",
+        "total_revenue": 4043.48,
+        "units_sold": 81,
+        "order_count": 73,
+        "avg_unit_price": 49.23,
+        "vendor_type": "Silverpine Enterprises"
+      },
+      {
+        "masked_sku": "SJC-49347",
+        "total_revenue": 7126.82,
+        "units_sold": 80,
+        "order_count": 67,
+        "avg_unit_price": 88.7,
+        "vendor_type": "Wexford International"
+      },
+      {
+        "masked_sku": "MFK-604061",
+        "total_revenue": 2434.39,
+        "units_sold": 74,
+        "order_count": 54,
+        "avg_unit_price": 33.21,
+        "vendor_type": "Ardenza Overseas"
+      }
+    ],
+    "low_moving_skus": [
+      {
+        "masked_sku": "IR151932",
+        "total_revenue": 3.77,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 3.77,
+        "vendor_type": "Verano Creations"
+      },
+      {
+        "masked_sku": "IR696598",
+        "total_revenue": 9.34,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 9.34,
+        "vendor_type": "Highveld Enterprises"
+      },
+      {
+        "masked_sku": "IR888836",
+        "total_revenue": 9.44,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 9.44,
+        "vendor_type": "Tessora Enterprises"
+      },
+      {
+        "masked_sku": "IR104020",
+        "total_revenue": 10.98,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 10.98,
+        "vendor_type": "Juniper Furnishings"
+      },
+      {
+        "masked_sku": "MFK-504705",
+        "total_revenue": 12.7,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 12.7,
+        "vendor_type": "Palmero Interiors"
+      },
+      {
+        "masked_sku": "IR628654",
+        "total_revenue": 13.18,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 13.18,
+        "vendor_type": "Bluecrest Overseas"
+      },
+      {
+        "masked_sku": "UQN-NH92292",
+        "total_revenue": 13.3,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 13.3,
+        "vendor_type": "Ardenza Overseas"
+      },
+      {
+        "masked_sku": "IR947743",
+        "total_revenue": 14.07,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 14.07,
+        "vendor_type": "Tessora Enterprises"
+      },
+      {
+        "masked_sku": "IR717168",
+        "total_revenue": 15.41,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 15.41,
+        "vendor_type": "Tessora Enterprises"
+      },
+      {
+        "masked_sku": "IR231425",
+        "total_revenue": 15.91,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 15.91,
+        "vendor_type": "Highveld Designs"
+      },
+      {
+        "masked_sku": "IR592226",
+        "total_revenue": 17.71,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 17.71,
+        "vendor_type": "Brightloom Supply Co"
+      },
+      {
+        "masked_sku": "IR812469",
+        "total_revenue": 18.26,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 18.26,
+        "vendor_type": "Brightloom Creations"
+      },
+      {
+        "masked_sku": "IR733108",
+        "total_revenue": 19.8,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 19.8,
+        "vendor_type": "Highveld Enterprises"
+      },
+      {
+        "masked_sku": "IR728449",
+        "total_revenue": 19.81,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 19.81,
+        "vendor_type": "Highveld Enterprises"
+      },
+      {
+        "masked_sku": "IR422136",
+        "total_revenue": 19.92,
+        "units_sold": 1,
+        "order_count": 1,
+        "avg_unit_price": 19.92,
+        "vendor_type": "Zephyra Enterprises"
+      }
+    ],
+    "non_moving_skus": [
+      {
+        "masked_sku": "CIT-UR-6252-09",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 342.4,
+        "vendor_type": "Zephyra Supply Co"
+      },
+      {
+        "masked_sku": "DVF-122269",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 525.11,
+        "vendor_type": "Granvia Decor"
+      },
+      {
+        "masked_sku": "FDQ-78762",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 1233.97,
+        "vendor_type": "Orbita Overseas"
+      },
+      {
+        "masked_sku": "IR102199",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 21.18,
+        "vendor_type": "Brightloom Creations"
+      },
+      {
+        "masked_sku": "IR112449",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 2,
+        "avg_unit_price": 294.94,
+        "vendor_type": "Tessora Trading Co"
+      },
+      {
+        "masked_sku": "IR125809",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 2,
+        "avg_unit_price": 871.9,
+        "vendor_type": "Highveld Furnishings"
+      },
+      {
+        "masked_sku": "IR151891",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 88.89,
+        "vendor_type": "Ardenza Interiors"
+      },
+      {
+        "masked_sku": "IR170708",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 245.43,
+        "vendor_type": "Marloq Home"
+      },
+      {
+        "masked_sku": "IR176331",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 770.39,
+        "vendor_type": "Highveld Furnishings"
+      },
+      {
+        "masked_sku": "IR177872",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 636.38,
+        "vendor_type": "Highveld Furnishings"
+      },
+      {
+        "masked_sku": "IR184216",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 207.94,
+        "vendor_type": "Kestrel Exports"
+      },
+      {
+        "masked_sku": "IR185031",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 298.73,
+        "vendor_type": "Ardenza Interiors"
+      },
+      {
+        "masked_sku": "IR186119",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 56.17,
+        "vendor_type": "Bluecrest Overseas"
+      },
+      {
+        "masked_sku": "IR192602",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 201.35,
+        "vendor_type": "Marloq Home"
+      },
+      {
+        "masked_sku": "IR198388",
+        "total_revenue": 0.0,
+        "units_sold": 0,
+        "order_count": 1,
+        "avg_unit_price": 484.19,
+        "vendor_type": "Highveld Furnishings"
+      }
+    ],
+    "sales_by_fulfilment_channel": {
+      "Closeout": {
+        "revenue": 106747.27,
+        "units": 558.0,
+        "lines": 516.0
+      },
+      "DropShip": {
+        "revenue": 77484.05,
+        "units": 399.0,
+        "lines": 313.0
+      },
+      "Import": {
+        "revenue": 693191.23,
+        "units": 4980.0,
+        "lines": 4136.0
+      },
+      "SecondWarehouse": {
+        "revenue": 35372.88,
+        "units": 364.0,
+        "lines": 233.0
+      },
+      "WareHouse": {
+        "revenue": 1754464.8,
+        "units": 5943.0,
+        "lines": 4984.0
+      }
+    },
+    "sales_by_carrier": {
+      "FEDX": {
+        "revenue": 1520030.95,
+        "units": 8417.0,
+        "lines": 6899.0
+      },
+      "LTL": {
+        "revenue": 779564.24,
+        "units": 1220.0,
+        "lines": 1148.0
+      },
+      "UPSN": {
+        "revenue": 144369.29,
+        "units": 742.0,
+        "lines": 601.0
+      },
+      "Unmapped": {
+        "revenue": 223295.75,
+        "units": 1865.0,
+        "lines": 1534.0
+      }
+    },
+    "top_customers": {
+      "Delmore": 579767.93,
+      "Ridgeway": 555942.32,
+      "Pelham Commerce": 529912.2,
+      "Direct Entry Orders": 301023.8,
+      "Brookline Lane -Zonda SC": 193132.25,
+      "Metro Bazaar": 117449.02,
+      "Ridgeway Marketplace": 90196.65,
+      "targetnova": 89869.42,
+      "Merrick home": 43068.91,
+      "Prime Buy": 34245.84
+    },
+    "business_insights": [
+      "Revenue concentration in hero SKUs: The top 10 SKUs generated \\$228,491.64 (8.6% of \\$2,667,260.23 total sales), led by MFK-46119 (\\$52,085.34 across 185 units).",
+      "Long-tail SKU sprawl: 1,686 SKUs sold only 1 unit over the 2-month period and 154 SKUs recorded 0 net units sold (only cancelled/pending/\\$0 lines), indicating opportunities to rationalize slow-moving catalog items or bundle them with top sellers.",
+      "Fulfilment channel split: WareHouse fulfilment drives 65.8% of revenue (\\$1,754,464.80) while Import accounts for 26.0% (\\$693,191.23), showing strong reliance on stocked domestic inventory.",
+      "Carrier mapping gap: 1,534 valid order lines (8.4% of revenue, \\$223,295.75) have 'Carrier Not Mapped', which limits freight-cost auditing and delivery SLA tracking across marketplace orders.",
+      "Customer concentration & order economics: Across 9,915 valid orders (12,244 units, AOV \\$269.01), top account 'Delmore' contributes 21.7% of total revenue (\\$579,767.93); meanwhile 452 cancelled lines represent lost demand worth investigating."
+    ]
+  }
+}

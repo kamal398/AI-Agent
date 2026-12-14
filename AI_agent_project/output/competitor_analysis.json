@@ -1,0 +1,80 @@
+[
+  {
+    "sku": "BM349936",
+    "our_product_title": "Benjara Power Reclining Chair w/ LED & USB (Black)",
+    "category_segment": "Power Reclining Chair w/ LED & USB",
+    "competitor_product": "Latitude Run Faux Leather Power Recliner with USB & Cup Holders",
+    "marketplace_or_website": "Wayfair",
+    "competitor_price": 549.99,
+    "our_price": 267.0,
+    "our_price_source": "Derived from sales_data (7,500 valid FEDX/UPSN parcel-furniture tier lines, 75th-pct parcel / 45th-pct LTL unit price; SKU ship weight 129 lbs)",
+    "price_difference": -282.99,
+    "price_difference_pct": -51.5,
+    "competitive_insight": "Priced \\$282.99 (51.5%) below Wayfair; strong value positioning\u2014highlight key features to capture margin."
+  },
+  {
+    "sku": "BM349938",
+    "our_product_title": "Benjara Oversized Corduroy Chaise Lounge (Dark Gray, Black)",
+    "category_segment": "Oversized Corduroy Chaise Lounge",
+    "competitor_product": "Ivy Bronx Oversized Corduroy Chaise Lounge Chair with Throw Pillows",
+    "marketplace_or_website": "Wayfair",
+    "competitor_price": 599.99,
+    "our_price": 576.39,
+    "our_price_source": "Derived from sales_data (1,148 valid LTL heavy-furniture tier lines, median unit price; SKU ship weight 219 lbs)",
+    "price_difference": -23.6,
+    "price_difference_pct": -3.9,
+    "competitive_insight": "Priced \\$23.60 (3.9%) below Wayfair; strong value positioning\u2014highlight key features to capture margin."
+  },
+  {
+    "sku": "BM349940",
+    "our_product_title": "Benjara 4-Drawer Tall Dresser Chest (White, Silver)",
+    "category_segment": "4-Drawer Tall Dresser Chest",
+    "competitor_product": "Saferich / Mainstays 4-Drawer Tall Bedroom Dresser Chest (32\" W)",
+    "marketplace_or_website": "Walmart",
+    "competitor_price": 219.99,
+    "our_price": 146.48,
+    "our_price_source": "Derived from sales_data (7,500 valid FEDX/UPSN parcel-furniture tier lines, median unit price; SKU ship weight 117 lbs)",
+    "price_difference": -73.51,
+    "price_difference_pct": -33.4,
+    "competitive_insight": "Priced \\$73.51 (33.4%) below Walmart; strong value positioning\u2014highlight key features to capture margin."
+  },
+  {
+    "sku": "BM349944",
+    "our_product_title": "Benjara Round Mirror Glass LED Coffee Table (White, Gold)",
+    "category_segment": "Round Mirror Glass LED Coffee Table",
+    "competitor_product": "Orren Ellis Round Fluted Mirrored Coffee Table with LED Lighting",
+    "marketplace_or_website": "Wayfair",
+    "competitor_price": 479.99,
+    "our_price": 146.48,
+    "our_price_source": "Derived from sales_data (7,500 valid FEDX/UPSN parcel-furniture tier lines, median unit price; SKU ship weight 115 lbs)",
+    "price_difference": -333.51,
+    "price_difference_pct": -69.5,
+    "competitive_insight": "Priced \\$333.51 (69.5%) below Wayfair; strong value positioning\u2014highlight key features to capture margin."
+  },
+  {
+    "sku": "BM349946",
+    "our_product_title": "Benjara Faux Marble Coffee Table w/ Drawer (White, Black)",
+    "category_segment": "Faux Marble Coffee Table w/ Drawer",
+    "competitor_product": "Walker Edison Modern Faux Marble Coffee Table with Storage Drawer",
+    "marketplace_or_website": "Amazon",
+    "competitor_price": 249.99,
+    "our_price": 146.48,
+    "our_price_source": "Derived from sales_data (7,500 valid FEDX/UPSN parcel-furniture tier lines, median unit price; SKU ship weight 84 lbs)",
+    "price_difference": -103.51,
+    "price_difference_pct": -41.4,
+    "competitive_insight": "Priced \\$103.51 (41.4%) below Amazon; strong value positioning\u2014highlight key features to capture margin."
+  },
+  {
+    "sku": "BM349951",
+    "our_product_title": "Benjara 70-Inch Electric Fireplace TV Stand (Gray Walnut, Gold)",
+    "category_segment": "70-Inch Electric Fireplace TV Stand",
+    "competitor_product": "Real Flame / Ameriwood Home 70\" Electric Fireplace Media Console",
+    "marketplace_or_website": "Home Depot",
+    "competitor_price": 649.0,
+    "our_price": 576.39,
+    "our_price_source": "Derived from sales_data (1,148 valid LTL heavy-furniture tier lines, median unit price; SKU ship weight 183 lbs)",
+    "price_difference": -72.61,
+    "price_difference_pct": -11.2,
+    "competitive_insight": "Priced \\$72.61 (11.2%) below Home Depot; strong value positioning\u2014highlight key features to capture margin."
+  }
+]
